@@ -1,0 +1,6 @@
+---
+ss:
+    _target_: llava.data.SSDataset
+    data_path: /data2/xiepuxuan/dataset/SS/caption/ss.json
+    media_dir:
+    global_batch_size: 8

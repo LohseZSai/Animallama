@@ -1,0 +1,6 @@
+---
+animallama_classification:
+    _target_: llava.data.AnimallamaClassificationDataset
+    data_path: /data2/xiepuxuan/dataset/AnimaLLaMA/animallama_classification.json
+    media_dir:
+    global_batch_size: 8

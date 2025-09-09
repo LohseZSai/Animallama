@@ -1,0 +1,6 @@
+---
+cct:
+    _target_: llava.data.CCTDataset
+    data_path: /data2/xiepuxuan/dataset/CCT/caption/cct.json
+    media_dir:
+    global_batch_size: 8

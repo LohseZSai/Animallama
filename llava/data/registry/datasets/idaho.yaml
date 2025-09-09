@@ -1,0 +1,6 @@
+---
+idaho:
+    _target_: llava.data.IdahoDataset
+    data_path: /data2/xiepuxuan/dataset/Idaho/caption/idaho.json
+    media_dir:
+    global_batch_size: 8

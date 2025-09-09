@@ -1,0 +1,6 @@
+---
+snapshotsafari:
+    _target_: llava.data.SnapshotSafariDataset
+    data_path: /data2/xiepuxuan/dataset/SnapshotSafari/caption/snapshotsafari.json
+    media_dir:
+    global_batch_size: 8

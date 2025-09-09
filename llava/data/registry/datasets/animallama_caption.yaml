@@ -1,0 +1,6 @@
+---
+animallama_caption:
+    _target_: llava.data.AnimallamaCaptionDataset
+    data_path: /data2/xiepuxuan/dataset/AnimaLLaMA/animallama_caption.json
+    media_dir:
+    global_batch_size: 8

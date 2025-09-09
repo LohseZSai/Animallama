@@ -1,0 +1,6 @@
+---
+wcs:
+    _target_: llava.data.WCSDataset
+    data_path: /data2/xiepuxuan/dataset/WCS/caption/wcs.json
+    media_dir:
+    global_batch_size: 8

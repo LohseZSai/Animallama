@@ -1,0 +1,18 @@
+# 忽略训练输出
+runs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 大文件和模型
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.npy
+*.npz
+
+# 其他常见临时文件
+*.log
+*.tmp
